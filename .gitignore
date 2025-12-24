@@ -1,0 +1,9 @@
+.idea
+analysis
+bin
+debug
+debug*
+release
+release*
+*.csv
+*.CMD
